@@ -1,8 +1,20 @@
 # Current status
 
-Working on posix compatibility, specifically the `_posixsubprocess` module, which JNR
+Working on posix compatibility, specifically the `_posixsubprocess` module, with JNR
 
 Close to zero effort is spent to gain performance, CPython compatibility is the only focus at the moment, that means java interop could be broken at some point.
+
+# Things that doesn't make sense
+
+Builtin modules are types, instead of modules, i.e.
+
+```python
+>>> import _io
+>>> type(_io)
+<type 'java.lang.Class'>
+>>> _io
+<type 'builtins._io'>
+```
 
 # Roadmap
 
