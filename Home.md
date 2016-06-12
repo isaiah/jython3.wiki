@@ -1,6 +1,6 @@
 # Current status
 
-Working on full PEP-380 compatibility, since it's essential to run all the tests, and to see proper error report.
+Working on posix compatibility, specifically the `_posixsubprocess` module, which JNR
 
 Close to zero effort is spent to gain performance, CPython compatibility is the only focus at the moment, that means java interop could be broken at some point.
 
