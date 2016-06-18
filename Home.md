@@ -1,10 +1,13 @@
-# Current status
+Current status
+===============
 
-Working on posix compatibility, specifically the `_posixsubprocess` module, with JNR
+-Working on posix compatibility, specifically the `_posixsubprocess` module, with JNR-
+Rewriting `_socket` module with `jnr-unixsocket`, to replace the current netty version.
 
 Close to zero effort is spent to gain performance, CPython compatibility is the only focus at the moment, that means java interop could be broken at some point.
 
-# Things that doesn't make sense
+Things that doesn't make sense
+================================
 
 Builtin modules are types, instead of modules, i.e.
 
@@ -16,7 +19,8 @@ Builtin modules are types, instead of modules, i.e.
 <type 'builtins._io'>
 ```
 
-# Roadmap
+Roadmap
+=======
 
 Changes that are not necessarily hard but involes a lot of work.
 
